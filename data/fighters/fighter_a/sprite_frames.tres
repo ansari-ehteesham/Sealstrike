@@ -1,0 +1,449 @@
+[gd_resource type="SpriteFrames" load_steps=84 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/idle/idle_1.png" id="idle1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/idle/idle_2.png" id="idle2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/idle/idle_3.png" id="idle3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/idle/idle_4.png" id="idle4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/walk/walk_1.png" id="walk1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/walk/walk_2.png" id="walk2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/walk/walk_3.png" id="walk3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/walk/walk_4.png" id="walk4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/walk/walk_5.png" id="walk5"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/walk/walk_6.png" id="walk6"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/jump/jump_1.png" id="jump1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/jump/jump_2.png" id="jump2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/jump/jump_3.png" id="jump3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/jump/jump_4.png" id="jump4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/jump/jump_5.png" id="jump5"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/jump/jump_6.png" id="jump6"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/crouch/crouch_1.png" id="crouch1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/crouch/crouch_2.png" id="crouch2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/crouch/crouch_3.png" id="crouch3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/punch/punch_1.png" id="punch1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/punch/punch_2.png" id="punch2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/punch/punch_3.png" id="punch3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/punch/punch_4.png" id="punch4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/hook/hook_1.png" id="hook1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/hook/hook_2.png" id="hook2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/hook/hook_3.png" id="hook3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/hook/hook_4.png" id="hook4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/kick/kick_1.png" id="kick1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/kick/kick_2.png" id="kick2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/kick/kick_3.png" id="kick3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/kick/kick_4.png" id="kick4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/block/block_1.png" id="block1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/block/block_2.png" id="block2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/knockdown/knockdown_1.png" id="knockdown1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/knockdown/knockdown_2.png" id="knockdown2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/knockdown/knockdown_3.png" id="knockdown3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/getup/getup_1.png" id="getup1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/getup/getup_2.png" id="getup2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/getup/getup_3.png" id="getup3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/hurt/hurt_1.png" id="hurt1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/hurt/hurt_2.png" id="hurt2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/hurt/hurt_3.png" id="hurt3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_1.png" id="victory1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_2.png" id="victory2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_3.png" id="victory3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_4.png" id="victory4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_5.png" id="victory5"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_6.png" id="victory6"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_7.png" id="victory7"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_8.png" id="victory8"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_9.png" id="victory9"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_10.png" id="victory10"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_11.png" id="victory11"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory/victory_12.png" id="victory12"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory_hold/victory_hold_1.png" id="victoryhold1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory_hold/victory_hold_2.png" id="victoryhold2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory_hold/victory_hold_3.png" id="victoryhold3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory_hold/victory_hold_4.png" id="victoryhold4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory_hold/victory_hold_5.png" id="victoryhold5"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/victory_hold/victory_hold_6.png" id="victoryhold6"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_1.png" id="cast1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_2.png" id="cast2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_3.png" id="cast3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_4.png" id="cast4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_5.png" id="cast5"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_6.png" id="cast6"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_7.png" id="cast7"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_8.png" id="cast8"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_9.png" id="cast9"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_10.png" id="cast10"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_11.png" id="cast11"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_12.png" id="cast12"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast/cast_13.png" id="cast13"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_1.png" id="castquick1"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_2.png" id="castquick2"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_3.png" id="castquick3"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_4.png" id="castquick4"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_5.png" id="castquick5"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_6.png" id="castquick6"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_7.png" id="castquick7"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_8.png" id="castquick8"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_9.png" id="castquick9"]
+[ext_resource type="Texture2D" path="res://assets/fighters/fighter_a/cast_quick/cast_quick_10.png" id="castquick10"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.3,
+"texture": ExtResource("idle1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle2")
+}, {
+"duration": 1.3,
+"texture": ExtResource("idle3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle4")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("walk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("walk2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("walk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("walk4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("walk5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("walk6")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("jump1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("jump2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("jump3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("jump4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("jump5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("jump6")
+}],
+"loop": false,
+"name": &"jump",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("crouch1")
+}],
+"loop": false,
+"name": &"crouch_down",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.3,
+"texture": ExtResource("crouch2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("crouch3")
+}],
+"loop": true,
+"name": &"crouch",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("punch1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("punch2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("punch3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("punch4")
+}],
+"loop": false,
+"name": &"punch",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("hook1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("hook2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("hook3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("hook4")
+}],
+"loop": false,
+"name": &"hook",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("kick1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("kick2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("kick3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("kick4")
+}],
+"loop": false,
+"name": &"kick",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("block1")
+}],
+"loop": false,
+"name": &"block",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("block2")
+}],
+"loop": false,
+"name": &"crouch_block",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("knockdown1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("knockdown2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("knockdown3")
+}],
+"loop": false,
+"name": &"knockdown",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("getup1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("getup2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("getup3")
+}],
+"loop": false,
+"name": &"get_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("hurt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("hurt2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("hurt3")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("victory1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victory12")
+}],
+"loop": false,
+"name": &"victory",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("victoryhold1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("victoryhold2")
+}],
+"loop": true,
+"name": &"victory_hold",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("cast1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("cast13")
+}],
+"loop": false,
+"name": &"cast",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("castquick1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("castquick1")
+}],
+"loop": false,
+"name": &"cast_quick",
+"speed": 16.0
+}]

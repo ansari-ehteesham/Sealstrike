@@ -1,0 +1,19 @@
+{
+  "source": "fighter_a_hurt.png",
+  "scale": 0.64,
+  "anchor": "feet",
+  "air_frames": [],
+  "frames": [
+    "hurt_1.png",
+    "hurt_2.png",
+    "hurt_3.png"
+  ],
+  "size": [
+    374,
+    402
+  ],
+  "feet": [
+    154.9,
+    398.1
+  ]
+}

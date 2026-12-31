@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="SealArt" format=3]
+
+[ext_resource type="Script" path="res://scripts/specials/seal_art.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/fighters/attack_data.gd" id="2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/art_lightning.wav" id="3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hook_hit.wav" id="4"]
+[ext_resource type="Texture2D" path="res://assets/effects/lightning/lightning_1.png" id="p1"]
+
+[sub_resource type="Resource" id="cast"]
+script = ExtResource("2")
+animation = &"cast_quick"
+strike_pose = 8
+startup_frames = 16
+active_frames = 2
+recovery_frames = 16
+damage = 0
+hitbox = Rect2(0, 900, 1, 1)
+
+[sub_resource type="Resource" id="hit"]
+script = ExtResource("2")
+damage = 12
+hit_stun_frames = 24
+hurt_pose = 0
+hit_stop_frames = 9
+knockback = 70.0
+block_stun_frames = 16
+block_pushback = 30.0
+chip_damage = 2
+shake = 0.75
+spark_size = 2.0
+hit_sound = ExtResource("4")
+
+[resource]
+script = ExtResource("1")
+display_name = "Falling Spark"
+shape = 1
+element = 2
+cost = 35.0
+cast = SubResource("cast")
+hit = SubResource("hit")
+hands = Vector2(95, -400)
+cast_sound = ExtResource("3")
+speed = 0.0
+delay = 0.5
+radius = 85.0
+inner = Color(1, 1, 1, 1)
+middle = Color(0.62, 0.72, 1, 1)
+outer = Color(0.35, 0.2, 0.95, 1)
+paintings = Array[Texture2D]([ExtResource("p1")])
+paintings_per_second = 14.0
+painting_anchor = Vector2(0.5, 0.92)
+painting_height = 1080.0

@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/fighters/fighter_a.tscn" id="1"]
+
+[node name="PracticeDummy" instance=ExtResource("1")]
+modulate = Color(0.75, 0.8, 0.92, 1)
+display_name = "Practice Dummy"
+
+[node name="HitFeedback" parent="." index="1"]
+grey = 0.85

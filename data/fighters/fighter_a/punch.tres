@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://scripts/fighters/attack_data.gd" id="1"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_a/hook.tres" id="2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_light.wav" id="s1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/punch_hit.wav" id="s2"]
+
+[resource]
+script = ExtResource("1")
+animation = &"punch"
+strike_pose = 2
+startup_frames = 3
+active_frames = 3
+recovery_frames = 6
+damage = 5
+hit_stop_frames = 5
+knockback = 10.0
+block_stun_frames = 8
+block_pushback = 15.0
+chip_damage = 0
+hit_stun_frames = 12
+shake = 0.25
+spark_size = 1.0
+hitbox = Rect2(90, -385, 70, 55)
+follow_up = ExtResource("2")
+swing_sound = ExtResource("s1")
+hit_sound = ExtResource("s2")
+step_forward = 45.0

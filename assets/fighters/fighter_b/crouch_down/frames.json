@@ -1,0 +1,48 @@
+{
+  "made_by": "made by tools/make_video_frames.py",
+  "clips": [
+    [
+      "crouch",
+      [
+        3,
+        5,
+        7
+      ]
+    ]
+  ],
+  "scale": 0.5437,
+  "frames": [
+    "crouch_down_1.png",
+    "crouch_down_2.png",
+    "crouch_down_3.png"
+  ],
+  "sequence": [
+    0,
+    1,
+    2
+  ],
+  "speed": 30,
+  "loop": false,
+  "size": [
+    356,
+    464
+  ],
+  "feet": [
+    178.9,
+    457.3
+  ],
+  "feet_of": [
+    [
+      179.4,
+      457.3
+    ],
+    [
+      179.3,
+      457.3
+    ],
+    [
+      178.7,
+      457.3
+    ]
+  ]
+}

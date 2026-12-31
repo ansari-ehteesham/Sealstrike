@@ -1,0 +1,26 @@
+{
+  "source": "fighter_a_jump.png",
+  "scale": 0.96,
+  "anchor": "body",
+  "air_frames": [
+    3,
+    4,
+    5
+  ],
+  "frames": [
+    "jump_1.png",
+    "jump_2.png",
+    "jump_3.png",
+    "jump_4.png",
+    "jump_5.png",
+    "jump_6.png"
+  ],
+  "size": [
+    262,
+    544
+  ],
+  "feet": [
+    156.0,
+    538.6
+  ]
+}

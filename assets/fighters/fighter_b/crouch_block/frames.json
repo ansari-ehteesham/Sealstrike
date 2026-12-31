@@ -1,0 +1,55 @@
+{
+  "made_by": "made by tools/make_video_frames.py",
+  "clips": [
+    [
+      "02_crouch_block_raise_seed22",
+      [
+        5,
+        7,
+        9,
+        13
+      ]
+    ]
+  ],
+  "scale": 0.5431,
+  "frames": [
+    "crouch_block_1.png",
+    "crouch_block_2.png",
+    "crouch_block_3.png",
+    "crouch_block_4.png"
+  ],
+  "sequence": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "speed": 30,
+  "loop": false,
+  "size": [
+    304,
+    373
+  ],
+  "feet": [
+    168.8,
+    363.8
+  ],
+  "feet_of": [
+    [
+      168.6,
+      364.3
+    ],
+    [
+      168.6,
+      364.3
+    ],
+    [
+      168.9,
+      364.3
+    ],
+    [
+      168.9,
+      364.3
+    ]
+  ]
+}

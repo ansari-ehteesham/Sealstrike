@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CpuDifficulty" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/fighters/cpu_difficulty.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Normal"
+reaction_time = 0.18
+think_interval = 0.2
+block_chance = 0.55
+duck_chance = 0.2
+aggression = 0.6
+combo_chance = 0.4
+punish_chance = 0.4
+jump_in_chance = 0.1
+dash_in_chance = 0.2
+retreat_chance = 0.2
+anti_air_chance = 0.35
+art_chance = 0.34
+ultimate_chance = 0.1
+art_defence = 0.45

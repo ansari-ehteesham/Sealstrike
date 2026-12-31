@@ -1,0 +1,24 @@
+{
+  "source": "fighter_b_idle_v2_spritecook.png",
+  "scale": 0.83,
+  "anchor": "feet",
+  "air_frames": [],
+  "frames": [
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+  ],
+  "size": [
+    347,
+    513
+  ],
+  "feet": [
+    182.2,
+    508.0
+  ]
+}

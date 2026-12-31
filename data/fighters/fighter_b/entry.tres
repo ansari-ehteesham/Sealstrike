@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="FighterEntry" format=3]
+
+[ext_resource type="Script" path="res://scripts/fighters/fighter_entry.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/fighters/fighter_palette.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/fighters/fighter_b.tscn" id="3"]
+[ext_resource type="SpriteFrames" path="res://data/fighters/fighter_b/sprite_frames.tres" id="4"]
+[ext_resource type="Texture2D" path="res://assets/ui/portraits/seiran.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/ui/portraits/seiran_victory.png" id="win"]
+[ext_resource type="Texture2D" path="res://assets/ui/portraits/seiran_closeup.png" id="close"]
+[ext_resource type="AudioStream" path="res://assets/audio/voice/seiran_name.wav" id="v0"]
+[ext_resource type="AudioStream" path="res://assets/audio/voice/seiran_line_1.wav" id="v1"]
+[ext_resource type="AudioStream" path="res://assets/audio/voice/seiran_line_2.wav" id="v2"]
+
+[sub_resource type="Resource" id="alt"]
+script = ExtResource("2")
+cloth_hues = Vector2(0.25, 0.55)
+cloth_hue_shift = 0.6
+cloth_saturation = 1.2
+shade_tint = Color(0.55, 0.12, 0.2, 0.85)
+
+[resource]
+script = ExtResource("1")
+display_name = "Seiran"
+tagline = "Calm and precise.
+Long palm strike, elbow, side kick."
+scene = ExtResource("3")
+card_frames = ExtResource("4")
+alt_palette = SubResource("alt")
+portrait = ExtResource("5")
+victory = ExtResource("win")
+closeup = ExtResource("close")
+face = Rect2(190, 0, 275, 275)
+accent = Color(0.35, 0.8, 0.95, 1)
+win_line = "Be still. The void does the rest."
+move_names = Array[String](["Tide Palm", "Falling Spark", "Still Wind", "Silent Horizon"])
+voice_name = ExtResource("v0")
+voice_name_seconds = 1.7
+voice_lines = Array[AudioStream]([ExtResource("v1"), ExtResource("v2")])
+voice_texts = Array[String](["Beyond this line, even light must kneel.", "Be still. The stars are listening."])

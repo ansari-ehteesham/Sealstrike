@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/stages/stage_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/stages/stage_atmosphere.gd" id="9"]
+[ext_resource type="Texture2D" path="res://assets/stages/emberreach_cliffs/background.png" id="2"]
+[ext_resource type="VideoStreamTheora" path="res://assets/stages/emberreach_cliffs/background_loop.ogv" id="v1"]
+[ext_resource type="Texture2D" path="res://assets/stages/emberreach_cliffs/background_loop_mask.png" id="v2"]
+
+[ext_resource type="AudioStream" path="res://assets/audio/ambience/lava_rumble.wav" id="s1"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/emberreach.ogg" id="m1"]
+
+[sub_resource type="Resource" id="a1"]
+script = ExtResource("9")
+kind = 2
+count = 6
+color = Color(0.75, 0.3, 0.2, 0.12)
+size_range = Vector2(300, 480)
+speed = 18
+area = Rect2(-300, 790, 2520, 230)
+in_front = false
+glow = false
+
+[sub_resource type="Resource" id="a2"]
+script = ExtResource("9")
+kind = 0
+count = 40
+color = Color(1.0, 0.55, 0.2, 0.9)
+size_range = Vector2(1.5, 3.5)
+speed = 50
+area = Rect2(0, 200, 1920, 900)
+in_front = false
+glow = true
+
+[sub_resource type="Resource" id="a3"]
+script = ExtResource("9")
+kind = 0
+count = 8
+color = Color(1.0, 0.6, 0.25, 0.9)
+size_range = Vector2(2.5, 4.5)
+speed = 80
+area = Rect2(0, 0, 1920, 1080)
+in_front = true
+glow = true
+
+[resource]
+script = ExtResource("1")
+display_name = "Emberreach Cliffs"
+background = ExtResource("2")
+background_loop = ExtResource("v1")
+background_loop_mask = ExtResource("v2")
+background_tint = Color(0.9, 0.88, 0.92, 1)
+floor_y = 970.0
+left_limit = 150.0
+right_limit = 1770.0
+left_start_x = 640.0
+right_start_x = 1280.0
+atmosphere = Array[ExtResource("9")]([SubResource("a1"), SubResource("a2"), SubResource("a3")])
+fighter_tint = Color(1, 0.9, 0.85, 1)
+rim_light = Color(1, 0.55, 0.25, 0.55)
+ambience = ExtResource("s1")
+ambience_volume_db = -6.0
+music = ExtResource("m1")

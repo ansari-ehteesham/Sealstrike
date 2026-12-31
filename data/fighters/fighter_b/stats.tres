@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="FighterStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/fighters/fighter_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+max_health = 130
+walk_forward_speed = 240.0
+walk_back_speed = 185.0
+body_half_width = 70.0
+jump_height = 260.0
+jump_air_time = 0.75
+jump_forward_speed = 320.0
+jump_back_speed = 260.0
+takeoff_time = 0.1
+landing_time = 0.1
+crouch_change_time = 0.1
+dash_distance = 230.0
+dash_time = 0.22
+back_dash_distance = 170.0
+back_dash_time = 0.24
+dash_animation_speed = 2.6
+guard_range = 450.0
+knockdown_distance = 220.0
+knockdown_height = 90.0
+knockdown_air_time = 0.4
+knockdown_slam_time = 0.2
+knockdown_fly_poses = 7
+knockdown_slam_poses = 4
+knockdown_settle_time = 0.3
+knockdown_hit_stop_frames = 14
+get_up_pose_time = 0.07
+stand_hurtbox = Rect2(-60, -440, 120, 440)
+crouch_hurtbox = Rect2(-60, -300, 120, 300)

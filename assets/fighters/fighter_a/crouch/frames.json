@@ -1,0 +1,19 @@
+{
+  "source": "fighter_a_crouch.png",
+  "scale": 0.56,
+  "anchor": "feet",
+  "air_frames": [],
+  "frames": [
+    "crouch_1.png",
+    "crouch_2.png",
+    "crouch_3.png"
+  ],
+  "size": [
+    241,
+    376
+  ],
+  "feet": [
+    120.7,
+    372.4
+  ]
+}

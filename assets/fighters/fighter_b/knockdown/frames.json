@@ -1,0 +1,135 @@
+{
+  "made_by": "made by tools/make_video_frames.py",
+  "clips": [
+    [
+      "09_knock_launch_seed93",
+      [
+        9,
+        11,
+        15
+      ]
+    ],
+    [
+      "10_knock_fall_seed101",
+      [
+        3,
+        5,
+        7,
+        9,
+        12,
+        15,
+        18,
+        21
+      ]
+    ],
+    [
+      "11_knock_settle_seed112",
+      [
+        3,
+        5,
+        7
+      ]
+    ]
+  ],
+  "scale": 0.7129,
+  "frames": [
+    "knockdown_1.png",
+    "knockdown_2.png",
+    "knockdown_3.png",
+    "knockdown_4.png",
+    "knockdown_5.png",
+    "knockdown_6.png",
+    "knockdown_7.png",
+    "knockdown_8.png",
+    "knockdown_9.png",
+    "knockdown_10.png",
+    "knockdown_11.png",
+    "knockdown_12.png",
+    "knockdown_13.png",
+    "knockdown_14.png"
+  ],
+  "sequence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "speed": 10,
+  "loop": false,
+  "size": [
+    652,
+    553
+  ],
+  "feet": [
+    290.3,
+    543.3
+  ],
+  "feet_of": [
+    [
+      375.1,
+      531.9
+    ],
+    [
+      399.7,
+      536.9
+    ],
+    [
+      488.8,
+      519.8
+    ],
+    [
+      438.2,
+      496.3
+    ],
+    [
+      304.6,
+      516.2
+    ],
+    [
+      340.6,
+      539.0
+    ],
+    [
+      358.4,
+      529.8
+    ],
+    [
+      247.2,
+      519.1
+    ],
+    [
+      224.0,
+      528.4
+    ],
+    [
+      235.8,
+      529.1
+    ],
+    [
+      255.7,
+      529.8
+    ],
+    [
+      267.8,
+      539.8
+    ],
+    [
+      368.7,
+      539.8
+    ],
+    [
+      300.6,
+      544.0
+    ]
+  ]
+}

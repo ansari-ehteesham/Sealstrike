@@ -1,0 +1,107 @@
+{
+  "made_by": "made by tools/make_video_frames.py",
+  "clips": [
+    [
+      "16_cast_seed204",
+      [
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        17,
+        20,
+        13,
+        10,
+        8,
+        5,
+        3
+      ]
+    ]
+  ],
+  "scale": 0.5132,
+  "frames": [
+    "cast_quick_1.png",
+    "cast_quick_2.png",
+    "cast_quick_3.png",
+    "cast_quick_4.png",
+    "cast_quick_5.png",
+    "cast_quick_6.png",
+    "cast_quick_7.png",
+    "cast_quick_8.png",
+    "cast_quick_9.png",
+    "cast_quick_10.png"
+  ],
+  "sequence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    7,
+    5,
+    3,
+    1,
+    0
+  ],
+  "speed": 16,
+  "loop": false,
+  "size": [
+    360,
+    530
+  ],
+  "feet": [
+    186.9,
+    521.8
+  ],
+  "feet_of": [
+    [
+      186.7,
+      521.8
+    ],
+    [
+      186.7,
+      521.8
+    ],
+    [
+      186.7,
+      521.8
+    ],
+    [
+      186.7,
+      521.8
+    ],
+    [
+      186.9,
+      521.8
+    ],
+    [
+      186.7,
+      521.8
+    ],
+    [
+      186.7,
+      521.8
+    ],
+    [
+      186.9,
+      521.8
+    ],
+    [
+      186.7,
+      521.8
+    ],
+    [
+      186.9,
+      521.8
+    ]
+  ]
+}

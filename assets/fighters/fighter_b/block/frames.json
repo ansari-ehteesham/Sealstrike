@@ -1,0 +1,55 @@
+{
+  "made_by": "made by tools/make_video_frames.py",
+  "clips": [
+    [
+      "01_block_raise_seed14",
+      [
+        4,
+        8,
+        11,
+        14
+      ]
+    ]
+  ],
+  "scale": 0.5431,
+  "frames": [
+    "block_1.png",
+    "block_2.png",
+    "block_3.png",
+    "block_4.png"
+  ],
+  "sequence": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "speed": 30,
+  "loop": false,
+  "size": [
+    344,
+    530
+  ],
+  "feet": [
+    186.9,
+    521.3
+  ],
+  "feet_of": [
+    [
+      172.2,
+      521.3
+    ],
+    [
+      188.2,
+      521.9
+    ],
+    [
+      177.9,
+      521.3
+    ],
+    [
+      170.9,
+      521.3
+    ]
+  ]
+}

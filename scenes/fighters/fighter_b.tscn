@@ -1,0 +1,47 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/fighters/fighter_a.tscn" id="1"]
+[ext_resource type="SpriteFrames" path="res://data/fighters/fighter_b/sprite_frames.tres" id="2"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_b/punch.tres" id="3"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_b/kick.tres" id="4"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_b/stats.tres" id="5"]
+
+[ext_resource type="Resource" path="res://data/specials/seiran_tide_palm.tres" id="a1"]
+[ext_resource type="Resource" path="res://data/specials/seiran_falling_spark.tres" id="a2"]
+[ext_resource type="Resource" path="res://data/specials/seiran_still_wind.tres" id="a3"]
+[ext_resource type="Script" path="res://scripts/specials/seal_art.gd" id="a4"]
+
+[node name="FighterB" instance=ExtResource("1")]
+display_name = "Seiran"
+stats = ExtResource("5")
+punch = ExtResource("3")
+kick = ExtResource("4")
+arts = Array[ExtResource("a4")]([ExtResource("a1"), ExtResource("a2"), ExtResource("a3")])
+ultimate = &"void_realm"
+ultimate_name = "Void Realm"
+
+[node name="Sprite" parent="." index="0"]
+sprite_frames = ExtResource("2")
+offset = Vector2(-182.2, -508)
+feet_points = Dictionary[StringName, Vector2]({
+&"cast_quick": Vector2(186.9, 521.8),
+&"cast": Vector2(186.9, 524.8),
+&"victory_hold": Vector2(157.4, 566.0),
+&"victory": Vector2(173.4, 566.0),
+&"hurt_low": Vector2(225.8, 390.8),
+&"hurt_body": Vector2(274.9, 491.3),
+&"hurt_high": Vector2(202.6, 488.3),
+&"idle": Vector2(182.2, 508),
+&"walk": Vector2(172.5, 509.6),
+&"jump": Vector2(185.2, 501.3),
+&"crouch_down": Vector2(178.9, 457.3),
+&"crouch": Vector2(177.9, 358.3),
+&"punch": Vector2(166.4, 505.5),
+&"hook": Vector2(174.4, 510.3),
+&"kick": Vector2(183.8, 503.8),
+&"block": Vector2(186.9, 521.3),
+&"crouch_block": Vector2(168.8, 363.8),
+&"knockdown": Vector2(290.3, 543.3),
+&"get_up": Vector2(247.3, 518.3),
+&"hurt": Vector2(182.2, 508)
+})

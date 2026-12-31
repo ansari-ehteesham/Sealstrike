@@ -1,0 +1,26 @@
+{
+  "source": "fighter_b_jump_v2_spritecook.png",
+  "scale": 0.83,
+  "anchor": "body",
+  "air_frames": [
+    3,
+    4,
+    5
+  ],
+  "frames": [
+    "jump_1.png",
+    "jump_2.png",
+    "jump_3.png",
+    "jump_4.png",
+    "jump_5.png",
+    "jump_6.png"
+  ],
+  "size": [
+    356,
+    506
+  ],
+  "feet": [
+    185.2,
+    501.3
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "made_by": "made by tools/make_video_frames.py",
+  "clips": [
+    [
+      "04_hurt_body_seed46",
+      [
+        9,
+        11,
+        22,
+        22,
+        11,
+        7
+      ]
+    ]
+  ],
+  "scale": 0.5431,
+  "frames": [
+    "hurt_body_1.png",
+    "hurt_body_2.png",
+    "hurt_body_3.png",
+    "hurt_body_4.png"
+  ],
+  "sequence": [
+    0,
+    1,
+    2,
+    2,
+    1,
+    3
+  ],
+  "speed": 10,
+  "loop": false,
+  "size": [
+    389,
+    500
+  ],
+  "feet": [
+    274.9,
+    491.3
+  ],
+  "feet_of": [
+    [
+      196.2,
+      491.3
+    ],
+    [
+      196.2,
+      491.3
+    ],
+    [
+      196.4,
+      491.3
+    ],
+    [
+      159.2,
+      491.3
+    ]
+  ]
+}

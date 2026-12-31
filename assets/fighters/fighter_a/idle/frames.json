@@ -1,0 +1,16 @@
+{
+  "frames": [
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png"
+  ],
+  "size": [
+    266,
+    461
+  ],
+  "feet": [
+    143.5,
+    456.4
+  ]
+}

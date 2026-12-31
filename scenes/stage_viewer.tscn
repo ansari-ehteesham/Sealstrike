@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/stages/stage_viewer.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/stages/lanternfall_courtyard.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/stages/emberreach_cliffs.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/stages/inkwash_vale.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/stages/jadefall_terrace.tscn" id="jade"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="7"]
+[ext_resource type="Script" path="res://scripts/match/match_director.gd" id="8"]
+[ext_resource type="Resource" path="res://data/match/standard_rules.tres" id="9"]
+[ext_resource type="Script" path="res://scripts/effects/fight_effects.gd" id="10"]
+[ext_resource type="Resource" path="res://data/cpu/master.tres" id="11"]
+[ext_resource type="Resource" path="res://data/cpu/easy.tres" id="12"]
+[ext_resource type="Resource" path="res://data/cpu/normal.tres" id="13"]
+[ext_resource type="Resource" path="res://data/cpu/hard.tres" id="14"]
+[ext_resource type="Script" path="res://scripts/fighters/cpu_difficulty.gd" id="15"]
+[ext_resource type="Script" path="res://scripts/audio/fight_sounds.gd" id="20"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/block.wav" id="21"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/land.wav" id="22"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/dash.wav" id="23"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/body_fall.wav" id="24"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/knock_out.wav" id="25"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/round_gong.wav" id="26"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/fight_drum.wav" id="27"]
+[ext_resource type="Script" path="res://scripts/ui/menus.gd" id="28"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/ui_tick.wav" id="29"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_a/entry.tres" id="30"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_b/entry.tres" id="31"]
+[ext_resource type="Script" path="res://scripts/fighters/fighter_entry.gd" id="32"]
+[ext_resource type="Resource" path="res://data/arcade/ladder.tres" id="40"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/title.ogg" id="41"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/victory.ogg" id="42"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cut_in.wav" id="43"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/spirit_ready.wav" id="44"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/refused.wav" id="45"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/ui_select.wav" id="46"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/ui_back.wav" id="47"]
+
+[node name="StageViewer" type="Node"]
+script = ExtResource("1")
+stages = Array[PackedScene]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("jade")])
+roster = Array[ExtResource("32")]([ExtResource("30"), ExtResource("31")])
+cpu_levels = Array[ExtResource("15")]([ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("11")])
+ladder = ExtResource("40")
+title_music = ExtResource("41")
+results_music = ExtResource("42")
+banner_sound = ExtResource("43")
+ready_sound = ExtResource("44")
+refused_sound = ExtResource("45")
+
+[node name="Hud" parent="." instance=ExtResource("7")]
+
+[node name="Match" type="Node" parent="."]
+script = ExtResource("8")
+rules = ExtResource("9")
+
+[node name="Effects" type="Node" parent="."]
+script = ExtResource("10")
+
+[node name="Sounds" type="Node" parent="."]
+script = ExtResource("20")
+block_sound = ExtResource("21")
+land_sound = ExtResource("22")
+dash_sound = ExtResource("23")
+body_fall_sound = ExtResource("24")
+knock_out_sound = ExtResource("25")
+round_sound = ExtResource("26")
+fight_sound = ExtResource("27")
+
+[node name="Menus" type="CanvasLayer" parent="."]
+layer = 20
+script = ExtResource("28")
+move_sound = ExtResource("29")
+select_sound = ExtResource("46")
+back_sound = ExtResource("47")

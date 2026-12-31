@@ -1,0 +1,19 @@
+{
+  "source": "fighter_a_knockdown.png",
+  "scale": 0.96,
+  "anchor": "mass",
+  "air_frames": [],
+  "frames": [
+    "knockdown_1.png",
+    "knockdown_2.png",
+    "knockdown_3.png"
+  ],
+  "size": [
+    511,
+    491
+  ],
+  "feet": [
+    264.0,
+    484.8
+  ]
+}

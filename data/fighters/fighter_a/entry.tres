@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="FighterEntry" format=3]
+
+[ext_resource type="Script" path="res://scripts/fighters/fighter_entry.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/fighters/fighter_palette.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/fighters/fighter_a.tscn" id="3"]
+[ext_resource type="SpriteFrames" path="res://data/fighters/fighter_a/sprite_frames.tres" id="4"]
+[ext_resource type="Texture2D" path="res://assets/ui/portraits/kairo.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/ui/portraits/kairo_victory.png" id="win"]
+[ext_resource type="Texture2D" path="res://assets/ui/portraits/kairo_closeup.png" id="close"]
+[ext_resource type="AudioStream" path="res://assets/audio/voice/kairo_name.wav" id="v0"]
+[ext_resource type="AudioStream" path="res://assets/audio/voice/kairo_line_1.wav" id="v1"]
+[ext_resource type="AudioStream" path="res://assets/audio/voice/kairo_line_2.wav" id="v2"]
+
+[sub_resource type="Resource" id="alt"]
+script = ExtResource("2")
+cloth_hue_shift = 0.31
+cloth_saturation = 1.7
+scarf_hue_shift = 0.45
+scarf_saturation = 0.18
+
+[resource]
+script = ExtResource("1")
+display_name = "Kairo"
+tagline = "Quick fists and fast feet.
+Jab into hook, a snapping kick."
+scene = ExtResource("3")
+card_frames = ExtResource("4")
+alt_palette = SubResource("alt")
+portrait = ExtResource("5")
+victory = ExtResource("win")
+closeup = ExtResource("close")
+face = Rect2(215, 0, 275, 275)
+accent = Color(1, 0.62, 0.16, 1)
+win_line = "The scroll remembers every strike."
+move_names = Array[String](["Cinder Fist", "Rising Pyre", "Scarf Gale", "Inkbound Scroll"])
+voice_name = ExtResource("v0")
+voice_name_seconds = 1.05
+voice_lines = Array[AudioStream]([ExtResource("v1"), ExtResource("v2")])
+voice_texts = Array[String](["Every strike I throw is written in ink!", "Your story ends on my page!"])

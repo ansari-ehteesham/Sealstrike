@@ -1,0 +1,15 @@
+# Godot
+.godot/
+/android/
+export_credentials.cfg
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+
+# The downloaded hand finder, run logs and finished builds
+gesture_service/model/
+gesture_service/logs/
+*.log
+build/

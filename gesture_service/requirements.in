@@ -1,0 +1,4 @@
+# 0.10.21 on purpose: later MediaPipe packages are reported to send usage data to Google
+# (https://github.com/google-ai-edge/mediapipe/issues/6291).
+mediapipe==0.10.21
+pytest

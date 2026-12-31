@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/stages/stage_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/stages/jadefall_terrace/background.png" id="2"]
+[ext_resource type="Script" path="res://scripts/stages/stage_atmosphere.gd" id="9"]
+[ext_resource type="Texture2D" path="res://assets/stages/jadefall_terrace/water_mask.png" id="w1"]
+[ext_resource type="AudioStream" path="res://assets/audio/ambience/waterfall.wav" id="s1"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/jadefall.ogg" id="m1"]
+
+[sub_resource type="Resource" id="a1"]
+script = ExtResource("9")
+kind = 2
+count = 8
+color = Color(0.92, 1, 0.98, 0.14)
+size_range = Vector2(260, 440)
+speed = 16
+area = Rect2(-300, 720, 2520, 210)
+in_front = false
+glow = false
+
+[sub_resource type="Resource" id="a2"]
+script = ExtResource("9")
+kind = 1
+count = 16
+color = Color(0.86, 0.24, 0.14, 0.9)
+size_range = Vector2(4, 7)
+speed = 46
+area = Rect2(-100, -50, 2120, 1180)
+in_front = false
+glow = false
+
+[sub_resource type="Resource" id="a3"]
+script = ExtResource("9")
+kind = 1
+count = 4
+color = Color(0.9, 0.3, 0.16, 0.9)
+size_range = Vector2(7, 10)
+speed = 66
+area = Rect2(-100, -50, 2120, 1180)
+in_front = true
+glow = false
+
+[resource]
+script = ExtResource("1")
+display_name = "Jadefall Terrace"
+background = ExtResource("2")
+background_tint = Color(0.92, 0.93, 0.94, 1)
+water_mask = ExtResource("w1")
+floor_y = 965.0
+atmosphere = Array[ExtResource("9")]([SubResource("a1"), SubResource("a2"), SubResource("a3")])
+fighter_tint = Color(1, 1, 0.97, 1)
+rim_light = Color(1, 0.95, 0.75, 0.4)
+ambience = ExtResource("s1")
+ambience_volume_db = -9.0
+music = ExtResource("m1")

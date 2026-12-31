@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="SealArt" format=3]
+
+[ext_resource type="Script" path="res://scripts/specials/seal_art.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/fighters/attack_data.gd" id="2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/art_wind.wav" id="3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hook_hit.wav" id="4"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_1.png" id="p1"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_2.png" id="p2"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_3.png" id="p3"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_4.png" id="p4"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_5.png" id="p5"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_6.png" id="p6"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_7.png" id="p7"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_8.png" id="p8"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_9.png" id="p9"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_10.png" id="p10"]
+[ext_resource type="Texture2D" path="res://assets/effects/gust/gust_11.png" id="p11"]
+
+[sub_resource type="Resource" id="cast"]
+script = ExtResource("2")
+animation = &"hook"
+strike_pose = 2
+startup_frames = 7
+active_frames = 2
+recovery_frames = 14
+damage = 0
+hitbox = Rect2(0, 900, 1, 1)
+
+[sub_resource type="Resource" id="hit"]
+script = ExtResource("2")
+damage = 4
+hit_stun_frames = 16
+hurt_pose = 1
+hit_stop_frames = 5
+knockback = 300.0
+block_stun_frames = 10
+block_pushback = 220.0
+chip_damage = 0
+shake = 0.4
+spark_size = 1.3
+hit_sound = ExtResource("4")
+
+[resource]
+script = ExtResource("1")
+display_name = "Scarf Gale"
+shape = 2
+element = 3
+cost = 20.0
+cast = SubResource("cast")
+hit = SubResource("hit")
+cast_sound = ExtResource("3")
+speed = 0.0
+delay = 0.0
+radius = 300.0
+inner = Color(0.95, 1, 0.97, 1)
+middle = Color(0.55, 0.95, 0.8, 1)
+outer = Color(0.2, 0.6, 0.5, 1)
+paintings = Array[Texture2D]([ExtResource("p1"), ExtResource("p2"), ExtResource("p3"), ExtResource("p4"), ExtResource("p5"), ExtResource("p6"), ExtResource("p7"), ExtResource("p8"), ExtResource("p9"), ExtResource("p10"), ExtResource("p11")])
+paintings_per_second = 20.0
+painting_anchor = Vector2(0.6, 0.5)
+painting_height = 400.0

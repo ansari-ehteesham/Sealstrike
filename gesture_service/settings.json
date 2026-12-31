@@ -1,0 +1,19 @@
+{
+  "port": 47800,
+  "seals": ["open_hand", "index_pinky", "thumb_pinky", "crossed_fingers"],
+  "moves": [
+    {"move": "art_1", "seals": ["open_hand"]},
+    {"move": "art_2", "seals": ["index_pinky"]},
+    {"move": "art_3", "seals": ["thumb_pinky"]},
+    {"move": "ultimate", "seals": ["crossed_fingers"]}
+  ],
+  "sequence_timeout_s": 2.5,
+  "cast_wait_s": 0.6,
+  "steady_frames": 5,
+  "release_frames": 3,
+  "min_confidence": 0.65,
+  "camera_index": 0,
+  "camera_width": 640,
+  "camera_height": 480,
+  "record_seconds": 3.0
+}

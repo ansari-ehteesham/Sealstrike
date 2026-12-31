@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="ArcadeLadder" format=3]
+
+[ext_resource type="Script" path="res://scripts/match/arcade_ladder.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/match/arcade_step.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/fighters/fighter_palette.gd" id="3"]
+
+[sub_resource type="Resource" id="shadow"]
+script = ExtResource("3")
+cloth_hues = Vector2(0, 1)
+cloth_hue_shift = 0.02
+cloth_saturation = 0.12
+scarf_hues = Vector2(0.98, 0.99)
+shade_tint = Color(0.45, 0.05, 0.12, 0.9)
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("2")
+heading = "FIRST TRIAL"
+mirror = false
+stage = 0
+level = 0
+
+[sub_resource type="Resource" id="s2"]
+script = ExtResource("2")
+heading = "SECOND TRIAL"
+mirror = true
+stage = 1
+level = 1
+
+[sub_resource type="Resource" id="s3"]
+script = ExtResource("2")
+heading = "THIRD TRIAL"
+mirror = false
+stage = 3
+level = 2
+
+[sub_resource type="Resource" id="s4"]
+script = ExtResource("2")
+heading = "FINAL TRIAL"
+mirror = true
+stage = 2
+level = 3
+opponent_name = "Shadow %s"
+palette = SubResource("shadow")
+
+[resource]
+script = ExtResource("1")
+steps = Array[ExtResource("2")]([SubResource("s1"), SubResource("s2"), SubResource("s3"), SubResource("s4")])

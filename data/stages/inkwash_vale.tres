@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/stages/stage_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://drafts/realm_seal_v1/arena.png" id="2"]
+[ext_resource type="Script" path="res://scripts/stages/stage_atmosphere.gd" id="9"]
+[ext_resource type="AudioStream" path="res://assets/audio/ambience/mountain_wind.wav" id="s1"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/inkwash.ogg" id="m1"]
+
+[sub_resource type="Resource" id="a1"]
+script = ExtResource("9")
+kind = 2
+count = 6
+color = Color(1, 0.98, 0.92, 0.16)
+size_range = Vector2(280, 460)
+speed = 14
+area = Rect2(-300, 740, 2520, 200)
+in_front = false
+glow = false
+
+[sub_resource type="Resource" id="a2"]
+script = ExtResource("9")
+kind = 1
+count = 14
+color = Color(0.8, 0.16, 0.12, 0.8)
+size_range = Vector2(3, 5)
+speed = 42
+area = Rect2(-100, -50, 2120, 1180)
+in_front = false
+glow = false
+
+[resource]
+script = ExtResource("1")
+display_name = "Inkwash Vale"
+background = ExtResource("2")
+background_tint = Color(0.9, 0.88, 0.86, 1)
+floor_y = 968.0
+atmosphere = Array[ExtResource("9")]([SubResource("a1"), SubResource("a2")])
+fighter_tint = Color(1, 0.98, 0.95, 1)
+rim_light = Color(0.12, 0.08, 0.1, 0.0)
+ambience = ExtResource("s1")
+ambience_volume_db = -8.0
+music = ExtResource("m1")

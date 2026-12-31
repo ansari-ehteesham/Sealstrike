@@ -1,0 +1,24 @@
+{
+  "source": "fighter_b_walk_v2_spritecook.png",
+  "scale": 0.83,
+  "anchor": "body",
+  "air_frames": [],
+  "frames": [
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png",
+    "walk_7.png",
+    "walk_8.png"
+  ],
+  "size": [
+    351,
+    515
+  ],
+  "feet": [
+    172.5,
+    509.6
+  ]
+}

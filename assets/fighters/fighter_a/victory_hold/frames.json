@@ -1,0 +1,77 @@
+{
+  "made_by": "made by tools/make_video_frames.py",
+  "clips": [
+    [
+      "01_victory_seed201",
+      [
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        26,
+        24,
+        22,
+        20
+      ]
+    ]
+  ],
+  "scale": 0.5113,
+  "frames": [
+    "victory_hold_1.png",
+    "victory_hold_2.png",
+    "victory_hold_3.png",
+    "victory_hold_4.png",
+    "victory_hold_5.png",
+    "victory_hold_6.png"
+  ],
+  "sequence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "speed": 9,
+  "loop": true,
+  "size": [
+    282,
+    535
+  ],
+  "feet": [
+    205.4,
+    526.2
+  ],
+  "feet_of": [
+    [
+      205.6,
+      526.2
+    ],
+    [
+      205.6,
+      526.2
+    ],
+    [
+      205.6,
+      526.2
+    ],
+    [
+      205.6,
+      526.2
+    ],
+    [
+      205.6,
+      526.2
+    ],
+    [
+      205.6,
+      526.2
+    ]
+  ]
+}

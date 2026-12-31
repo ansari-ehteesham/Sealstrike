@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MatchRules" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/match/match_rules.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+rounds_to_win = 2
+round_time = 60
+round_intro_time = 1.2
+fight_text_time = 0.7
+round_end_time = 3.0
+fade_time = 0.3
+match_end_time = 1.5
+practice_refill_time = 3.0

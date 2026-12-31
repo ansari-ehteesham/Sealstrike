@@ -1,0 +1,79 @@
+[gd_resource type="Resource" script_class="StageData" format=3 uid="uid://cv6pvxqhwnpw5"]
+
+[ext_resource type="Script" uid="uid://cktcq77pljx7l" path="res://scripts/stages/stage_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/stages/stage_atmosphere.gd" id="9"]
+[ext_resource type="Texture2D" uid="uid://djw7y6inxn67w" path="res://assets/stages/lanternfall_courtyard/background.png" id="2"]
+[ext_resource type="VideoStreamTheora" path="res://assets/stages/lanternfall_courtyard/background_loop.ogv" id="v1"]
+[ext_resource type="Texture2D" path="res://assets/stages/lanternfall_courtyard/background_loop_mask.png" id="v2"]
+
+[ext_resource type="AudioStream" path="res://assets/audio/ambience/mountain_wind.wav" id="s1"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/lanternfall.ogg" id="m1"]
+
+[sub_resource type="Resource" id="a1"]
+script = ExtResource("9")
+kind = 2
+count = 7
+color = Color(0.65, 0.8, 1.0, 0.09)
+size_range = Vector2(260, 420)
+speed = 12
+area = Rect2(-300, 760, 2520, 210)
+in_front = false
+glow = false
+
+[sub_resource type="Resource" id="a2"]
+script = ExtResource("9")
+kind = 3
+count = 9
+color = Color(1.0, 0.8, 0.4, 0.8)
+size_range = Vector2(2, 3.5)
+speed = 14
+area = Rect2(0, 250, 420, 600)
+in_front = false
+glow = true
+
+[sub_resource type="Resource" id="a3"]
+script = ExtResource("9")
+kind = 3
+count = 9
+color = Color(1.0, 0.8, 0.4, 0.8)
+size_range = Vector2(2, 3.5)
+speed = 14
+area = Rect2(1500, 250, 420, 600)
+in_front = false
+glow = true
+
+[sub_resource type="Resource" id="a4"]
+script = ExtResource("9")
+kind = 1
+count = 12
+color = Color(1.0, 0.74, 0.84, 0.8)
+size_range = Vector2(3, 4.5)
+speed = 38
+area = Rect2(-100, -50, 2120, 1180)
+in_front = false
+glow = false
+
+[sub_resource type="Resource" id="a5"]
+script = ExtResource("9")
+kind = 1
+count = 5
+color = Color(1.0, 0.78, 0.86, 0.85)
+size_range = Vector2(5, 7)
+speed = 55
+area = Rect2(-100, -50, 2120, 1180)
+in_front = true
+glow = false
+
+[resource]
+script = ExtResource("1")
+display_name = "Lanternfall Courtyard"
+background = ExtResource("2")
+background_loop = ExtResource("v1")
+background_loop_mask = ExtResource("v2")
+floor_y = 955.0
+atmosphere = Array[ExtResource("9")]([SubResource("a1"), SubResource("a2"), SubResource("a3"), SubResource("a4"), SubResource("a5")])
+fighter_tint = Color(0.88, 0.93, 1, 1)
+rim_light = Color(0.7, 0.85, 1, 0.42)
+ambience = ExtResource("s1")
+ambience_volume_db = -4.0
+music = ExtResource("m1")

@@ -1,0 +1,30 @@
+SEALSTRIKE 1.0
+
+START
+  Windows: extract the whole zip first, then double-click Sealstrike.exe.
+           If Windows shows "Windows protected your PC": More info, then Run anyway.
+           Keep the seal_camera folder next to the game. It is the hand tracking.
+  Linux:   chmod +x Sealstrike.x86_64   then   ./Sealstrike.x86_64
+  macOS:   unzip Sealstrike-macOS.zip and start Sealstrike. If macOS refuses:
+           System Settings, Privacy & Security, Open Anyway.
+  Linux and macOS have not been tested yet, and have no built-in hand tracking.
+
+KEYS (player one)
+  A D        move            W or Space  jump          S   crouch
+  J          punch           K           kick
+  U I O      seal arts       L           ultimate (full Spirit bar)
+  Esc        pause           Tap a direction twice to dash.
+  Hold away from the opponent to block.
+  Player two and gamepad: "How to play" in the main menu.
+
+HAND SEALS (webcam)
+  Main menu, Hand seals, Camera ON. Hold a seal still until it lights up.
+  Open hand, index + little finger, thumb + little finger = the three seal arts.
+  Crossed fingers, hand turned sideways = the ultimate.
+  The camera picture never leaves your computer and is never saved.
+
+SLOW?
+  Options: turn "Full resolution" and "Stage effects" off.
+
+More help: https://github.com/ansari-ehteesham/Sealstrike
+Licences: THIRD_PARTY_NOTICES.txt

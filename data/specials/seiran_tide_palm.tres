@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="SealArt" format=3]
+
+[ext_resource type="Script" path="res://scripts/specials/seal_art.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/fighters/attack_data.gd" id="2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/art_water.wav" id="3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hook_hit.wav" id="4"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_1.png" id="p1"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_2.png" id="p2"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_3.png" id="p3"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_4.png" id="p4"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_5.png" id="p5"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_6.png" id="p6"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_7.png" id="p7"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_8.png" id="p8"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_9.png" id="p9"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_10.png" id="p10"]
+[ext_resource type="Texture2D" path="res://assets/effects/water_bolt/water_bolt_11.png" id="p11"]
+
+[sub_resource type="Resource" id="cast"]
+script = ExtResource("2")
+animation = &"punch"
+strike_pose = 2
+startup_frames = 13
+active_frames = 2
+recovery_frames = 18
+damage = 0
+hitbox = Rect2(0, 900, 1, 1)
+
+[sub_resource type="Resource" id="hit"]
+script = ExtResource("2")
+damage = 8
+hit_stun_frames = 18
+hurt_pose = 1
+hit_stop_frames = 6
+knockback = 80.0
+block_stun_frames = 12
+block_pushback = 50.0
+chip_damage = 1
+shake = 0.4
+spark_size = 1.6
+hit_sound = ExtResource("4")
+
+[resource]
+script = ExtResource("1")
+display_name = "Tide Palm"
+shape = 0
+element = 1
+cost = 25.0
+cast = SubResource("cast")
+hit = SubResource("hit")
+cast_sound = ExtResource("3")
+speed = 880.0
+delay = 0.5
+radius = 78.0
+inner = Color(0.9, 1, 1, 1)
+middle = Color(0.25, 0.75, 1, 1)
+outer = Color(0.05, 0.25, 0.8, 1)
+paintings = Array[Texture2D]([ExtResource("p1"), ExtResource("p2"), ExtResource("p3"), ExtResource("p4"), ExtResource("p5"), ExtResource("p6"), ExtResource("p7"), ExtResource("p8"), ExtResource("p9"), ExtResource("p10"), ExtResource("p11")])
+paintings_per_second = 16.0
+painting_anchor = Vector2(0.72, 0.53)
+painting_height = 235.0

@@ -1,0 +1,54 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/fighters/fighter.gd" id="1"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_a/stats.tres" id="2"]
+[ext_resource type="SpriteFrames" path="res://data/fighters/fighter_a/sprite_frames.tres" id="3"]
+[ext_resource type="Script" path="res://scripts/fighters/fighter_sprite.gd" id="4"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_a/punch.tres" id="5"]
+[ext_resource type="Resource" path="res://data/fighters/fighter_a/kick.tres" id="6"]
+[ext_resource type="Script" path="res://scripts/fighters/hit_feedback.gd" id="7"]
+
+[ext_resource type="Resource" path="res://data/specials/kairo_cinder_fist.tres" id="a1"]
+[ext_resource type="Resource" path="res://data/specials/kairo_rising_pyre.tres" id="a2"]
+[ext_resource type="Resource" path="res://data/specials/kairo_scarf_gale.tres" id="a3"]
+[ext_resource type="Script" path="res://scripts/specials/seal_art.gd" id="a4"]
+
+[node name="FighterA" type="Node2D"]
+script = ExtResource("1")
+display_name = "Kairo"
+stats = ExtResource("2")
+punch = ExtResource("5")
+kick = ExtResource("6")
+arts = Array[ExtResource("a4")]([ExtResource("a1"), ExtResource("a2"), ExtResource("a3")])
+ultimate = &"inkbound_scroll"
+ultimate_name = "Inkbound Scroll"
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("3")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-143.5, -456.4)
+script = ExtResource("4")
+feet_points = Dictionary[StringName, Vector2]({
+&"cast_quick": Vector2(176.0, 465.0),
+&"cast": Vector2(177.0, 467.0),
+&"victory_hold": Vector2(205.4, 526.2),
+&"victory": Vector2(165.4, 526.2),
+&"idle": Vector2(143.5, 456.4),
+&"walk": Vector2(140, 440.6),
+&"jump": Vector2(156, 538.6),
+&"crouch_down": Vector2(120.7, 372.4),
+&"crouch": Vector2(120.7, 372.4),
+&"punch": Vector2(147.8, 450.4),
+&"hook": Vector2(145.5, 448.9),
+&"kick": Vector2(113.2, 440.4),
+&"block": Vector2(161.8, 442.7),
+&"crouch_block": Vector2(161.8, 442.7),
+&"knockdown": Vector2(264, 484.8),
+&"get_up": Vector2(288.1, 451.4),
+&"hurt": Vector2(154.9, 398.1)
+})
+
+[node name="HitFeedback" type="Node" parent="."]
+script = ExtResource("7")

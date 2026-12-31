@@ -1,0 +1,18 @@
+{
+  "source": "fighter_a_block.png",
+  "scale": 0.62,
+  "anchor": "feet",
+  "air_frames": [],
+  "frames": [
+    "block_1.png",
+    "block_2.png"
+  ],
+  "size": [
+    306,
+    446
+  ],
+  "feet": [
+    161.8,
+    442.7
+  ]
+}

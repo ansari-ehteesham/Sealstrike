@@ -1,0 +1,21 @@
+{
+  "source": "fighter_a_walk_v3.png",
+  "scale": 0.96,
+  "anchor": "body",
+  "frames": [
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png"
+  ],
+  "size": [
+    284,
+    446
+  ],
+  "feet": [
+    140.0,
+    440.6
+  ]
+}
